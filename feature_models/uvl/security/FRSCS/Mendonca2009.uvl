@@ -57,7 +57,7 @@ features
 										alternative
 											Binary
 											Float
-											Integer
+											"Integer"
 									Threshold
 							Storage
 								mandatory
@@ -318,5 +318,5 @@ constraints
 	Binary | !Kyber
 	Binary | !ClassicMcEliece
 	Confidentiality | !TemplateProtection
-	Integer | !CKKS
+	"Integer" | !CKKS
 	!Saber | VeryFast
