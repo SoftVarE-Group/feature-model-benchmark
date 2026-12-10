@@ -112,7 +112,7 @@ features
 												mandatory
 													Customtaxation
 														mandatory
-															Type
+															"Type"
 																mandatory
 																	Type_1 {abstract true}
 																		mandatory
